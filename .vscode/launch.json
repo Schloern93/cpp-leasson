@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Cpp_Leasson.elf",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/mnt/c/wa/01_Projects/cpp-leasson/CmakeBuild/GCC/Source/Cpp_Leasson.elf",
+            "args": [],
+            "stopAtEntry": true,
+            "cwd": "/mnt/c/wa/01_Projects/cpp-leasson",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}
