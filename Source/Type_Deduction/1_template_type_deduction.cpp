@@ -4,9 +4,13 @@ template <typename T> void f(T param) {
 }
 
 int main(int argc, char *argv[]) {
-  f(42);
-  f(3.14);
-  f("Hello, World!");
+  int x = 27;
+  const int cx = x;
+  const int &rx = x;
+
+  f(x);
+  f(cx);
+  f(rx);
 
   return 0;
 }
